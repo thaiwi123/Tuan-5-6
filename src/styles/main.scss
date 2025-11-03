@@ -1,0 +1,14 @@
+@use "./buttonCard";
+
+
+$primary-color: #007bff;
+
+.container {
+  text-align: center;
+  margin-top: 80px;
+
+  h1 {
+    color: $primary-color;
+    margin-bottom: 30px;
+  }
+}
